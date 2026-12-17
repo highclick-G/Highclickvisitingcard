@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>High Click Studio | Aravind</title>
+
+  <meta name="description" content="High Click Studio - The Photography Company. Connect with founder Aravind.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: #101010;
+      color: white;
+      min-height: 100vh;
+    }
+
+    :root {
+      --orange: #f6a719;
+      --black: #101010;
+      --white: #ffffff;
+      --gray: #b9b9b9;
+    }
+
+    .container {
+      max-width: 1100px;
+      width: 92%;
+      margin: auto;
+      padding: 25px 0;
+    }
+
+    /* Header */
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 25px;
+    }
+
+    .header-text {
+      font-size: 11px;
+      letter-spacing: 2px;
+      color: #ccc;
+    }
+
+    /* Main Card */
+
+    .profile-card {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: #191919;
+      border: 1px solid #333;
+      border-radius: 22px;
+      overflow: hidden;
+    }
+
+    /* Founder Image */
+
+    /* Founder Image */
+    .profile-image {
+      min-height: 620px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .profile-image>img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+      display: block;
+    }
+
+    /* Top Right Logo Watermark */
+    .corner-logo {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      width: 100px;
+      height: 100px;
+      padding: 7px;
+      background: #ffffff;
+      border-radius: 50%;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 5;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.16);
+    }
+
+    .corner-logo img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: contain;
+      border-radius: 50%;
+    }
+
+    /* Profile Content */
+
+    .profile-content {
+      padding: 55px 45px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .subtitle {
+      color: var(--orange);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 65px;
+      margin: 15px 0 5px;
+    }
+
+    .designation {
+      color: #ddd;
+      font-size: 16px;
+      margin-bottom: 25px;
+    }
+
+    .divider {
+      width: 55px;
+      height: 3px;
+      background: var(--orange);
+      margin-bottom: 25px;
+    }
+
+    .description {
+      color: var(--gray);
+      font-size: 14px;
+      line-height: 1.9;
+      margin-bottom: 30px;
+    }
+
+    /* Social Links */
+
+    .social-links {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+
+    .social-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 18px;
+      background: #222;
+      border: 1px solid #393939;
+      border-radius: 12px;
+      text-decoration: none;
+      color: white;
+      transition: 0.3s;
+    }
+
+    .social-btn:hover {
+      border-color: var(--orange);
+      background: #29251d;
+      transform: translateY(-3px);
+    }
+
+    .social-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .social-icon {
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 10px;
+      background: #3a2b17;
+      color: var(--orange);
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .social-name {
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .social-info {
+      display: block;
+      color: #aaa;
+      font-size: 11px;
+      margin-top: 4px;
+      font-weight: 400;
+    }
+
+    .arrow {
+      color: var(--orange);
+      font-size: 22px;
+    }
+
+    /* Footer */
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      padding: 25px 5px;
+      color: #777;
+      font-size: 10px;
+      letter-spacing: 2px;
+    }
+
+    /* Mobile Responsive */
+
+    @media (max-width: 750px) {
+
+      .container {
+        width: 94%;
+        padding-top: 15px;
+      }
+
+      header {
+        margin-bottom: 15px;
+      }
+
+      .header-text {
+        font-size: 9px;
+      }
+
+      .profile-card {
+        grid-template-columns: 1fr;
+      }
+
+      .profile-image {
+        height: 430px;
+        min-height: auto;
+      }
+
+      .profile-content {
+        padding: 35px 23px;
+      }
+
+      h1 {
+        font-size: 52px;
+      }
+
+      footer {
+        flex-direction: column;
+        gap: 12px;
+        line-height: 1.6;
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- Header -->
+
+    <header>
+
+      <div class="header-text">
+        DIGITAL VISITING CARD
+      </div>
+
+    </header>
+
+
+    <!-- Founder Profile -->
+
+    <section class="profile-card">
+
+      <!-- Founder Photo -->
+
+      <div class="profile-image">
+
+        <img src="assets/founder-aravind.jpg" alt="Founder Aravind">
+
+        <!-- Top Right Logo Watermark -->
+        <div class="corner-logo">
+          <img src="assets/highclick-logo.webp.jpeg" alt="High Click Studio">
+        </div>
+
+      </div>
+
+      <!-- Profile Details -->
+
+      <div class="profile-content">
+
+        <div class="subtitle">
+          Meet the Founder
+        </div>
+
+        <h1>Aravind</h1>
+
+        <p class="designation">
+          Founder · High Click Studio
+        </p>
+
+        <div class="divider"></div>
+
+        <p class="description">
+          Welcome to High Click Studio – The Photography Company.
+
+          Connect with us and explore our photography,
+          creative work and latest updates through our
+          social media platforms.
+        </p>
+
+
+        <!-- Contact Links -->
+
+        <div class="social-links">
+
+
+          <!-- WhatsApp -->
+
+          <a href="https://wa.me/919514284820" target="_blank" rel="noopener noreferrer" class="social-btn">
+
+            <div class="social-left">
+
+              <div class="social-icon">
+                W
+              </div>
+
+              <div class="social-name">
+
+                WhatsApp
+
+                <span class="social-info">
+                  +91 95142 84820
+                </span>
+
+              </div>
+
+            </div>
+
+            <span class="arrow">↗</span>
+
+          </a>
+
+
+          <!-- Instagram -->
+
+          <a href="https://www.instagram.com/highcliickstudio?evlk=bmUyMmd6cjR3ZDVz" target="_blank"
+            rel="noopener noreferrer" class="social-btn">
+
+            <div class="social-left">
+
+              <div class="social-icon">
+                ◎
+              </div>
+
+              <div class="social-name">
+
+                Instagram
+
+                <span class="social-info">
+                  Follow our latest work
+                </span>
+
+              </div>
+
+            </div>
+
+            <span class="arrow">↗</span>
+
+          </a>
+
+
+          <!-- YouTube -->
+
+          <a href="https://youtube.com/@highclickstudio-eka?si=nIm02KIWRyfTsYnJ" target="_blank"
+            rel="noopener noreferrer" class="social-btn">
+
+            <div class="social-left">
+
+              <div class="social-icon">
+                ▶
+              </div>
+
+              <div class="social-name">
+
+                YouTube
+
+                <span class="social-info">
+                  Watch our videos
+                </span>
+
+              </div>
+
+            </div>
+
+            <span class="arrow">↗</span>
+
+          </a>
+
+
+          <!-- Official Website -->
+
+          <a href="https://highclickphotography.netlify.app/" target="_blank" rel="noopener noreferrer"
+            class="social-btn">
+
+            <div class="social-left">
+
+              <div class="social-icon">
+                H
+              </div>
+
+              <div class="social-name">
+
+                Official Website
+
+                <span class="social-info">
+                  Explore High Click Studio
+                </span>
+
+              </div>
+
+            </div>
+
+            <span class="arrow">↗</span>
+
+          </a>
+
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+      <span>
+        HIGH CLICK STUDIO · THE PHOTOGRAPHY COMPANY
+      </span>
+
+      <span>
+        Thank You For Connecting With Us
+      </span>
+
+    </footer>
+
+  </div>
+
+</body>
+
+</html>
